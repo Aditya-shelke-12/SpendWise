@@ -1,6 +1,6 @@
-# 💸 Smart Expense Tracker
+# 💸 SpendWise
 
-![Smart Expense Tracker](https://img.shields.io/badge/Status-Active-success.svg) ![Python Version](https://img.shields.io/badge/Python-3.x-blue.svg) ![License](https://img.shields.io/badge/License-MIT-purple.svg)
+![SpendWise](https://img.shields.io/badge/Status-Active-success.svg) ![Python Version](https://img.shields.io/badge/Python-3.x-blue.svg) ![License](https://img.shields.io/badge/License-MIT-purple.svg)
 
 A modern, fast, and feature-rich desktop application built with Python and Tkinter to help you track your expenses, manage your budgets, and visualize your spending habits. Designed with a sleek dark-mode interface, it offers a premium user experience without the need for complex database setups.
 
@@ -38,8 +38,8 @@ Make sure you have Python 3 installed on your system. You will also need to inst
 
 1. **Clone the repository** (or download the source code):
    ```bash
-   git clone https://github.com/yourusername/smart-expense-tracker.git
-   cd smart-expense-tracker
+   git clone https://github.com/yourusername/spendwise.git
+   cd spendwise
    ```
 
 2. **Install the dependencies**:
@@ -50,7 +50,7 @@ Make sure you have Python 3 installed on your system. You will also need to inst
 
 3. **Run the application**:
    ```bash
-   python expense_tracker.py
+   python spendwise.py
    ```
 
 ---
@@ -67,8 +67,8 @@ Make sure you have Python 3 installed on your system. You will also need to inst
 ## 📂 Project Structure
 
 ```text
-📁 smart-expense-tracker
-├── 📄 expense_tracker.py    # Main application source code
+📁 spendwise
+├── 📄 spendwise.py          # Main application source code
 ├── 📄 expenses.json         # Auto-generated local database file
 └── 📄 README.md             # Project documentation
 ```

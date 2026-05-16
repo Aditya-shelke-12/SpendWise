@@ -128,7 +128,7 @@ class ExpenseTrackerData:
 class ModernApp(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Smart Expense Tracker")
+        self.title("SpendWise")
         self.geometry("900x700")
         self.configure(bg=BG_COLOR)
         
@@ -197,7 +197,7 @@ class ModernApp(tk.Tk):
     def create_header(self):
         header = ttk.Frame(self, style="Dark.TFrame")
         header.pack(fill='x', padx=20, pady=(20, 0))
-        title = ttk.Label(header, text="💸 Smart Expense Tracker", style="Header.TLabel")
+        title = ttk.Label(header, text="💸 SpendWise", style="Header.TLabel")
         title.pack(side='left')
 
     def on_tab_change(self, event):
